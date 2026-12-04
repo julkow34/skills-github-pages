@@ -1,3 +1,4 @@
+Trzymaj sie
 ---
-title: Welcome to my blog!
+title: Pozdrawiam cie
 ---
